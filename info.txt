@@ -1,0 +1,3 @@
+This project contains the UserInputValidator class.
+It validates lists of strings and keeps only valid positive integers.
+It can also display a validation message with the results.
